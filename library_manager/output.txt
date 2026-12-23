@@ -1,0 +1,10 @@
+Alice borrowed: Book: Python 101 by A. Rao (ID 1)
+Could not borrow: Python 101 is not available for borrowing.
+bob borrowed: Book: C++ 101 by A. Rao (ID 1)
+Could not borrow: Bob has reached the borrowing limit of 1 items.
+Book: Python 101 by A. Rao (ID 1) -> late fee for 3 days: Rs 6
+Book: C++ 101 by A. Rao (ID 1) -> late fee for 3 days: Rs 6
+Magazine: Python 101 by MK News (ID 1) - Issue 1 -> late fee for 3 days: Rs 3
+DVD: Python 101 by Airtribe (ID 1) - Duration: 120 mins -> late fee for 3 days: Rs 15
+DVD: Java 101 by Airtribe (ID 1) - Duration: 90 mins -> late fee for 3 days: Rs 15
+Total items created: 5
